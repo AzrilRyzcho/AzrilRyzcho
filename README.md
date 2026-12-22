@@ -4,7 +4,7 @@
 </div>
 
 ## Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,tailwind,mysql,vscode,git,github&theme=dark&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=php,laravel,html,css,js,mysql&theme=dark&perline=8)](https://skillicons.dev)
 <br/>
 
 ## GitHub Stats
