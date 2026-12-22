@@ -7,12 +7,6 @@
 [![My Skills](https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,tailwind,mysql,vscode,git,github&theme=dark&perline=8)](https://skillicons.dev)
 <br/>
 
-## About Me
-
-**I am an Information Systems undergraduate student at Malikussaleh University with an interest in learning and developing web development skills.**
-
-**Currently exploring Laravel, Web Development, and Software Engineering while building personal and academic projects.**
-
 ## GitHub Stats
 <p align="left">
   <img src="https://streak-stats.demolab.com/?user=AzrilRyzcho&theme=shadow_blue&hide_border=true" alt="GitHub Streak" />
